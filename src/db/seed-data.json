@@ -1,0 +1,2822 @@
+{
+  "destinations": [
+    {
+      "slug": "lake-como",
+      "name": "Lake Como",
+      "country": "Italy",
+      "region": "Europe",
+      "latitude": 45.9869,
+      "longitude": 9.2572,
+      "heroImage": "/images/lake-como-1600.webp",
+      "description": "Glacial waters framed by terraced cypress gardens, neoclassical palazzos, and quiet Riva launches beneath the Lombardy Alps."
+    },
+    {
+      "slug": "amalfi-coast",
+      "name": "Amalfi Coast",
+      "country": "Italy",
+      "region": "Europe",
+      "latitude": 40.634,
+      "longitude": 14.6027,
+      "heroImage": "/images/amalfi-coast-1600.webp",
+      "description": "Sunlit limestone cliffs scented with lemon groves, vaulted sea terraces, and panoramic sanctuaries suspended above the Tyrrhenian."
+    },
+    {
+      "slug": "paris",
+      "name": "Paris",
+      "country": "France",
+      "region": "Europe",
+      "latitude": 48.8676,
+      "longitude": 2.3282,
+      "heroImage": "/images/paris-1600.webp",
+      "description": "Haussmannian limestone townhouses, private winter gardens, and quiet modernist salons steps from the Tuileries and Place Vendôme."
+    },
+    {
+      "slug": "st-moritz",
+      "name": "St. Moritz",
+      "country": "Switzerland",
+      "region": "Europe",
+      "latitude": 46.4908,
+      "longitude": 9.8355,
+      "heroImage": "/images/st-moritz-1600.webp",
+      "description": "High-altitude serenity carved from aged larch and Engadin granite, uniting ski-in access with mineral cave baths and alpine light."
+    },
+    {
+      "slug": "santorini",
+      "name": "Santorini",
+      "country": "Greece",
+      "region": "Europe",
+      "latitude": 36.4618,
+      "longitude": 25.3753,
+      "heroImage": "/images/santorini-1600.webp",
+      "description": "Sculpted whitewashed cave residences carved into volcanic caldera cliffs overlooking the deep indigo Aegean at dusk."
+    },
+    {
+      "slug": "mallorca",
+      "name": "Mallorca",
+      "country": "Spain",
+      "region": "Europe",
+      "latitude": 39.7484,
+      "longitude": 2.6484,
+      "heroImage": "/images/mallorca-1600.webp",
+      "description": "Restored honey-stone fincas tucked into ancient olive groves beneath the Tramuntana peaks, shaped for slow Mediterranean days."
+    },
+    {
+      "slug": "udaipur",
+      "name": "Udaipur",
+      "country": "India",
+      "region": "India",
+      "latitude": 24.5764,
+      "longitude": 73.6808,
+      "heroImage": "/images/udaipur-1600.webp",
+      "description": "White marble palaces and carved sandstone havelis mirrored in calm Lake Pichola against the Aravalli hills of southern Rajasthan."
+    },
+    {
+      "slug": "jaipur",
+      "name": "Jaipur",
+      "country": "India",
+      "region": "India",
+      "latitude": 26.9124,
+      "longitude": 75.7873,
+      "heroImage": "/images/jaipur-1600.webp",
+      "description": "Terracotta courtyards, arched colonnades, and quiet stepwell gardens uniting royal Rajasthani craftsmanship with contemporary calm."
+    },
+    {
+      "slug": "alleppey",
+      "name": "Alleppey",
+      "country": "India",
+      "region": "India",
+      "latitude": 9.4981,
+      "longitude": 76.3388,
+      "heroImage": "/images/alleppey-1600.webp",
+      "description": "Teak-wood waterfront pavilions and private heritage kettuvallam cruises gliding through the misty emerald backwaters of Kerala."
+    },
+    {
+      "slug": "kyoto",
+      "name": "Kyoto",
+      "country": "Japan",
+      "region": "Asia",
+      "latitude": 35.0037,
+      "longitude": 135.7786,
+      "heroImage": "/images/kyoto-1600.webp",
+      "description": "Intimate modern ryokans crafted from hinoki cypress and raw plaster, anchored by moss-draped stone gardens near quiet temple lanes."
+    },
+    {
+      "slug": "tokyo",
+      "name": "Tokyo",
+      "country": "Japan",
+      "region": "Asia",
+      "latitude": 35.6646,
+      "longitude": 139.7398,
+      "heroImage": "/images/tokyo-1600.webp",
+      "description": "Skyline sanctuaries of warm cedar and quiet acoustic stillness rising above lantern-lit backstreets and distant views of Mount Fuji."
+    },
+    {
+      "slug": "bali",
+      "name": "Ubud & Bali",
+      "country": "Indonesia",
+      "region": "Asia",
+      "latitude": -8.5069,
+      "longitude": 115.2625,
+      "heroImage": "/images/bali-1600.webp",
+      "description": "Open-air bamboo and volcanic stone pavilions cantilevered over emerald river valleys, misty rice terraces, and sacred springs."
+    },
+    {
+      "slug": "maldives",
+      "name": "Baa Atoll",
+      "country": "Maldives",
+      "region": "Indian Ocean",
+      "latitude": 5.1112,
+      "longitude": 73.0684,
+      "heroImage": "/images/maldives-1600.webp",
+      "description": "Overwater teak villas suspended above a UNESCO biosphere lagoon, reached exclusively by private seaplane at golden hour."
+    },
+    {
+      "slug": "seychelles",
+      "name": "Seychelles",
+      "country": "Seychelles",
+      "region": "Indian Ocean",
+      "latitude": -4.6796,
+      "longitude": 55.492,
+      "heroImage": "/images/seychelles-1600.webp",
+      "description": "Secluded granite-boulder coves where sculpted coastal villas meet warm turquoise shallows and untouched tropical reserve."
+    },
+    {
+      "slug": "marrakech",
+      "name": "Marrakech",
+      "country": "Morocco",
+      "region": "Africa",
+      "latitude": 31.6295,
+      "longitude": -7.9811,
+      "heroImage": "/images/marrakech-1600.webp",
+      "description": "Rose-ochre tadelakt walls, carved cedar arches, and fragrant orange-tree courtyards opening toward the snow-capped High Atlas."
+    },
+    {
+      "slug": "cape-town",
+      "name": "Cape Town",
+      "country": "South Africa",
+      "region": "Africa",
+      "latitude": -33.9581,
+      "longitude": 18.3776,
+      "heroImage": "/images/cape-town-1600.webp",
+      "description": "Modern glass-and-limestone coastal houses perched between the Atlantic swell and the dramatic granite cliffs of Table Mountain."
+    },
+    {
+      "slug": "big-sur",
+      "name": "Big Sur",
+      "country": "United States",
+      "region": "Americas",
+      "latitude": 36.2704,
+      "longitude": -121.8081,
+      "heroImage": "/images/big-sur-1600.webp",
+      "description": "Weathered redwood and fieldstone sanctuaries tucked into coastal cliffs above the drifting Pacific mist and ancient canyon groves."
+    },
+    {
+      "slug": "patagonia",
+      "name": "Patagonia",
+      "country": "Chile",
+      "region": "Americas",
+      "latitude": -51.0695,
+      "longitude": -73.0285,
+      "heroImage": "/images/patagonia-1600.webp",
+      "description": "Minimalist timber-and-slate expedition lodges facing glacial turquoise lakes and jagged granite spires at the edge of the continent."
+    }
+  ],
+  "hotels": [
+    {
+      "slug": "palazzo-aurelia-lake-como",
+      "name": "Palazzo Aurelia",
+      "destinationSlug": "lake-como",
+      "destination": "Lake Como",
+      "country": "Italy",
+      "city": "Tremezzo",
+      "address": "Via Regina 18, 22016 Tremezzo CO",
+      "category": "palace",
+      "description": "A seventeenth-century limestone palazzo suspended above Lake Como with terraced cypress gardens, private Riva launches, and candlelit neoclassical salons.",
+      "heroImage": "/images/lake-como-1600.webp",
+      "galleryImages": [
+        "/images/paris-1600.webp",
+        "/images/amalfi-coast-1600.webp",
+        "/images/mallorca-1600.webp"
+      ],
+      "amenities": [
+        "Private Boat Dock",
+        "Thermal Spa",
+        "Michelin Dining",
+        "Infinity Pool",
+        "Concierge",
+        "Helipad"
+      ],
+      "seedRating": "4.92",
+      "seedReviewCount": 148,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Cypress Terrace Junior Suite",
+          "description": "Sun-drenched sanctuary overlooking terraced lemon groves and stone colonnades.",
+          "roomType": "Junior Suite",
+          "maxGuests": 2,
+          "sizeSqm": 56,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 89000,
+          "amenities": [
+            "Garden Terrace",
+            "Rain Shower",
+            "Espresso Bar"
+          ],
+          "imageUrl": "/images/paris-1600.webp"
+        },
+        {
+          "name": "Bellagio Lake Suite",
+          "description": "Corner suite with frescoed ceilings, travertine soaking tub, and panoramic lake balcony.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 78,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 125000,
+          "amenities": [
+            "Lake View Balcony",
+            "Butler Service",
+            "Marble Bath",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        },
+        {
+          "name": "Grand Aurelia Penthouse",
+          "description": "Entire top-floor residence with dining salon, wine cellar, and 360-degree lakefront loggia.",
+          "roomType": "Penthouse",
+          "maxGuests": 4,
+          "sizeSqm": 195,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 310000,
+          "amenities": [
+            "Private Elevator",
+            "Dining Salon",
+            "Dedicated Chef",
+            "Rooftop Loggia"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "villa-serena-bellagio",
+      "name": "Villa Serena Bellagio",
+      "destinationSlug": "lake-como",
+      "destination": "Lake Como",
+      "country": "Italy",
+      "city": "Bellagio",
+      "address": "Via Melzi d'Eril 9, 22021 Bellagio CO",
+      "category": "villa",
+      "description": "An intimate waterfront estate wrapped in camellia gardens, stone boathouses, and serene lakeside dining pergolas.",
+      "heroImage": "/images/lake-como-1600.webp",
+      "galleryImages": [
+        "/images/amalfi-coast-1600.webp",
+        "/images/santorini-1600.webp"
+      ],
+      "amenities": [
+        "Private Boat Dock",
+        "Wine Cellar",
+        "Infinity Pool",
+        "Spa",
+        "Private Beach Club"
+      ],
+      "seedRating": "4.84",
+      "seedReviewCount": 92,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Camellia Garden Room",
+          "description": "Quiet ground-floor suite opening directly onto manicured camellia lawns.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 46,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 72000,
+          "amenities": [
+            "Garden Patio",
+            "Marble Bath",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        },
+        {
+          "name": "Lago Loggia Suite",
+          "description": "Arched stone balcony overlooking the quiet northern fork of the lake.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 74,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 109000,
+          "amenities": [
+            "Lakefront Loggia",
+            "Soaking Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/santorini-1600.webp"
+        },
+        {
+          "name": "Boathouse Lake Villa",
+          "description": "Two-bedroom private shoreline residence with direct wooden jetty access.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 165,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 225000,
+          "amenities": [
+            "Private Pier",
+            "Riva Launch",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "maison-solstice-amalfi",
+      "name": "Maison Solstice",
+      "destinationSlug": "amalfi-coast",
+      "destination": "Amalfi Coast",
+      "country": "Italy",
+      "city": "Ravello",
+      "address": "Via San Cosma 4, 84010 Ravello SA",
+      "category": "villa",
+      "description": "Carved into the cliffs of Ravello, Maison Solstice pairs sunlit limewashed arches with heirloom ceramic floors and sweeping Tyrrhenian horizons.",
+      "heroImage": "/images/amalfi-coast-1600.webp",
+      "galleryImages": [
+        "/images/lake-como-1600.webp",
+        "/images/santorini-1600.webp"
+      ],
+      "amenities": [
+        "Cliffside Pool",
+        "Private Beach Club",
+        "Wine Cellar",
+        "Limoncello Grove",
+        "Spa"
+      ],
+      "seedRating": "4.88",
+      "seedReviewCount": 112,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Citrus Courtyard Room",
+          "description": "Quiet Mediterranean retreat opening onto scented orange blossom gardens.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 44,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 74000,
+          "amenities": [
+            "Private Patio",
+            "Vietri Tile Bath",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        },
+        {
+          "name": "Belvedere Sea Suite",
+          "description": "Vaulted ceiling suite framed by floor-to-ceiling shutters opening over the gulf.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 72,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 118000,
+          "amenities": [
+            "Panoramic Terrace",
+            "Soaking Tub",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/santorini-1600.webp"
+        },
+        {
+          "name": "Cliffside Horizon Villa",
+          "description": "Private stone villa with plunge pool heated to sunset and arched sea-facing veranda.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 140,
+          "bedConfig": "2 Queen Beds",
+          "pricePerNightCents": 185000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Outdoor Shower",
+            "Sea Terrace"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "convento-alta-positano",
+      "name": "Convento Alta",
+      "destinationSlug": "amalfi-coast",
+      "destination": "Amalfi Coast",
+      "country": "Italy",
+      "city": "Positano",
+      "address": "Via Laurito 22, 84017 Positano SA",
+      "category": "boutique",
+      "description": "A restored cliffside monastery uniting vaulted cloisters, hand-painted majolica suites, and terraced coastal supper tables.",
+      "heroImage": "/images/amalfi-coast-1600.webp",
+      "galleryImages": [
+        "/images/mallorca-1600.webp",
+        "/images/lake-como-1600.webp"
+      ],
+      "amenities": [
+        "Cliffside Pool",
+        "Michelin Dining",
+        "Concierge",
+        "Private Boat Dock",
+        "Wellness"
+      ],
+      "seedRating": "4.81",
+      "seedReviewCount": 76,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Cloister Sanctuary Room",
+          "description": "Serene plaster-walled suite overlooking the sunlit citrus cloister.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 42,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 68000,
+          "amenities": [
+            "Arched Balcony",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        },
+        {
+          "name": "Majolica Sea Junior Suite",
+          "description": "Artisan ceramic floors paired with shuttered sea views toward Capri.",
+          "roomType": "Junior Suite",
+          "maxGuests": 2,
+          "sizeSqm": 58,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 96000,
+          "amenities": [
+            "Sea Terrace",
+            "Soaking Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        },
+        {
+          "name": "Abbot Panoramic Suite",
+          "description": "Expansive corner terrace residence suspended directly above the cove.",
+          "roomType": "Suite",
+          "maxGuests": 4,
+          "sizeSqm": 115,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 168000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Butler Service",
+            "Dining Terrace"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "maison-vermeil-paris",
+      "name": "Maison Vermeil",
+      "destinationSlug": "paris",
+      "destination": "Paris",
+      "country": "France",
+      "city": "Paris",
+      "address": "14 Rue de Castiglione, 75001 Paris",
+      "category": "palace",
+      "description": "Steps from Place Vendôme, Maison Vermeil balances Haussmannian plasterwork, curated modernist art, and a serene private winter garden.",
+      "heroImage": "/images/paris-1600.webp",
+      "galleryImages": [
+        "/images/lake-como-1600.webp",
+        "/images/st-moritz-1600.webp"
+      ],
+      "amenities": [
+        "Winter Garden",
+        "Champagne Salon",
+        "Chauffeur Service",
+        "Private Hammam",
+        "Concierge"
+      ],
+      "seedRating": "4.86",
+      "seedReviewCount": 129,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Courtyard Signature Room",
+          "description": "Peaceful Parisian pied-à-terre wrapped in woven linen and antique brass details.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 42,
+          "bedConfig": "1 Queen Bed",
+          "pricePerNightCents": 68000,
+          "amenities": [
+            "Courtyard View",
+            "Walk-in Rain Shower",
+            "Artisan Bar"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        },
+        {
+          "name": "Tuileries Atelier Suite",
+          "description": "Tall French doors framing garden vistas, custom walnut millwork, and limestone bath.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 64,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 112000,
+          "amenities": [
+            "Juliet Balcony",
+            "Deep Soaking Tub",
+            "Butler Pantry"
+          ],
+          "imageUrl": "/images/st-moritz-1600.webp"
+        },
+        {
+          "name": "Vendôme Collector Residence",
+          "description": "Top-floor apartment featuring herringbone oak floors and curated sculpture collection.",
+          "roomType": "Penthouse",
+          "maxGuests": 4,
+          "sizeSqm": 152,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 245000,
+          "amenities": [
+            "Private Terrace",
+            "Chauffeur Service",
+            "Dining Salon"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "hotel-rive-saint-germain",
+      "name": "Hôtel Rive Saint-Germain",
+      "destinationSlug": "paris",
+      "destination": "Paris",
+      "country": "France",
+      "city": "Paris",
+      "address": "29 Rue de Lille, 75007 Paris",
+      "category": "boutique",
+      "description": "A Left Bank literary townhouse of warm travertine libraries, candlelit courtyard teas, and tailored suites facing quiet mansard roofs.",
+      "heroImage": "/images/paris-1600.webp",
+      "galleryImages": [
+        "/images/lake-como-1600.webp",
+        "/images/mallorca-1600.webp"
+      ],
+      "amenities": [
+        "Fireplace Lounge",
+        "Spa",
+        "Concierge",
+        "Champagne Salon",
+        "Wine Cellar"
+      ],
+      "seedRating": "4.79",
+      "seedReviewCount": 84,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Saint-Germain Salon Room",
+          "description": "Quiet timber-paneled sanctuary overlooking the cobbled inner courtyard.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 38,
+          "bedConfig": "1 Queen Bed",
+          "pricePerNightCents": 62000,
+          "amenities": [
+            "Garden View",
+            "Brass Bath",
+            "Espresso Bar"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        },
+        {
+          "name": "Galerie Junior Suite",
+          "description": "High-ceilinged Left Bank suite framed by custom linen drapery and marble mantel.",
+          "roomType": "Junior Suite",
+          "maxGuests": 2,
+          "sizeSqm": 54,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 92000,
+          "amenities": [
+            "Fireplace",
+            "Reading Alcove",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        },
+        {
+          "name": "Mansard Rooftop Suite",
+          "description": "Zinc-roofline suite with private terrace views toward the Seine.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 88,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 149000,
+          "amenities": [
+            "Rooftop Terrace",
+            "Butler Service",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "chalet-valmore-st-moritz",
+      "name": "Chalet Valmore",
+      "destinationSlug": "st-moritz",
+      "destination": "St. Moritz",
+      "country": "Switzerland",
+      "city": "St. Moritz",
+      "address": "Via Suvretta 29, 7500 St. Moritz",
+      "category": "alpine",
+      "description": "High-altitude quiet luxury carved from aged larch and Engadin granite, offering ski-in access, a thermal cave pool, and fireside library lounges.",
+      "heroImage": "/images/st-moritz-1600.webp",
+      "galleryImages": [
+        "/images/patagonia-1600.webp",
+        "/images/lake-como-1600.webp"
+      ],
+      "amenities": [
+        "Ski-In / Ski-Out",
+        "Thermal Cave Pool",
+        "Alpine Spa",
+        "Private Ski Butler",
+        "Fireplace Lounge"
+      ],
+      "seedRating": "4.90",
+      "seedReviewCount": 81,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Larch Forest Room",
+          "description": "Fragrant timber refuge framing snow-dusted pines and crisp valley mornings.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 48,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 89000,
+          "amenities": [
+            "Heated Balcony",
+            "Stone Bath",
+            "Ski Locker"
+          ],
+          "imageUrl": "/images/patagonia-1600.webp"
+        },
+        {
+          "name": "Engadin Peak Suite",
+          "description": "Warm timber suite with wood-burning fireplace and sweeping alpine valley views.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 84,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 148000,
+          "amenities": [
+            "Fireplace",
+            "Heated Balcony",
+            "Ski Locker"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        },
+        {
+          "name": "Valmore Family Residence",
+          "description": "Two-bedroom alpine sanctuary with private sauna and panoramic dining room.",
+          "roomType": "Residence",
+          "maxGuests": 6,
+          "sizeSqm": 180,
+          "bedConfig": "2 King Beds & 2 Twins",
+          "pricePerNightCents": 275000,
+          "amenities": [
+            "Private Sauna",
+            "Full Kitchen",
+            "Mountain Terrace"
+          ],
+          "imageUrl": "/images/patagonia-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "haus-engadin-silvaplana",
+      "name": "Haus Engadin",
+      "destinationSlug": "st-moritz",
+      "destination": "St. Moritz",
+      "country": "Switzerland",
+      "city": "Silvaplana",
+      "address": "Via dal Corvatsch 14, 7513 Silvaplana",
+      "category": "alpine",
+      "description": "Contemporary stone-and-glass alpine retreat perched above the frozen lakes of Silvaplana with wood-fired sauna pavilions.",
+      "heroImage": "/images/st-moritz-1600.webp",
+      "galleryImages": [
+        "/images/patagonia-1600.webp",
+        "/images/big-sur-1600.webp"
+      ],
+      "amenities": [
+        "Thermal Spa",
+        "Fireplace Lounge",
+        "Ski-In / Ski-Out",
+        "Michelin Dining",
+        "Wellness"
+      ],
+      "seedRating": "4.82",
+      "seedReviewCount": 63,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Corvatsch Timber Room",
+          "description": "Minimalist Engadin suite dressed in brushed wool and oiled larch.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 44,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 76000,
+          "amenities": [
+            "Mountain View",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/patagonia-1600.webp"
+        },
+        {
+          "name": "Glacier Lake Suite",
+          "description": "Panoramic windows capturing frozen lake reflections and high-ridge light.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 78,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 124000,
+          "amenities": [
+            "Lake View Balcony",
+            "Fireplace",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/big-sur-1600.webp"
+        },
+        {
+          "name": "Summit Wellness Loft",
+          "description": "Vaulted attic residence with cedar steam room and private dining hearth.",
+          "roomType": "Penthouse",
+          "maxGuests": 4,
+          "sizeSqm": 146,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 218000,
+          "amenities": [
+            "Private Sauna",
+            "Private Elevator",
+            "Alpine Butler"
+          ],
+          "imageUrl": "/images/patagonia-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "caldera-house-oia",
+      "name": "Caldera House Oia",
+      "destinationSlug": "santorini",
+      "destination": "Santorini",
+      "country": "Greece",
+      "city": "Oia",
+      "address": "Nik. Nomikou Cliff Path, 84702 Oia",
+      "category": "villa",
+      "description": "Minimalist whitewashed cave villas suspended over the Aegean caldera, featuring travertine plunge pools and sunset wine tastings.",
+      "heroImage": "/images/santorini-1600.webp",
+      "galleryImages": [
+        "/images/amalfi-coast-1600.webp",
+        "/images/mallorca-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Cliffside Pool",
+        "Spa",
+        "Wine Cellar",
+        "Concierge"
+      ],
+      "seedRating": "4.91",
+      "seedReviewCount": 134,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Aegean Vault Room",
+          "description": "Sculpted lime-plaster sanctuary opening directly onto quiet morning sea views.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 42,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 79000,
+          "amenities": [
+            "Sea Terrace",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        },
+        {
+          "name": "Caldera Plunge Suite",
+          "description": "Carved volcanic suite with heated terrace plunge pool facing the sunset.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 66,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 119000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Panoramic Terrace",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        },
+        {
+          "name": "Horizon Cave Villa",
+          "description": "Two-level cliffside residence with shaded pergola dining above the caldera.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 138,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 212000,
+          "amenities": [
+            "Infinity Pool",
+            "Butler Service",
+            "Outdoor Cinema"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "imerovigli-white-sanctuary",
+      "name": "Skaros White Sanctuary",
+      "destinationSlug": "santorini",
+      "destination": "Santorini",
+      "country": "Greece",
+      "city": "Imerovigli",
+      "address": "Skaros Ridge 8, 84700 Imerovigli",
+      "category": "boutique",
+      "description": "A serene adults-focused hideaway along the quietest ridge of Imerovigli with handmade ceramics, linen canopies, and candlelit sea decks.",
+      "heroImage": "/images/santorini-1600.webp",
+      "galleryImages": [
+        "/images/amalfi-coast-1600.webp",
+        "/images/seychelles-1600.webp"
+      ],
+      "amenities": [
+        "Cliffside Pool",
+        "Wellness",
+        "Wine Cellar",
+        "Concierge",
+        "Private Boat Dock"
+      ],
+      "seedRating": "4.83",
+      "seedReviewCount": 88,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Ridge Terrace Room",
+          "description": "Sunlit arched room celebrating crisp Cycladic minimalism.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 40,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 67000,
+          "amenities": [
+            "Caldera View",
+            "Walk-in Shower",
+            "Espresso Bar"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        },
+        {
+          "name": "Sunset Veranda Suite",
+          "description": "Sweeping uninterrupted horizon framed by travertine lounging decks.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 62,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 104000,
+          "amenities": [
+            "Outdoor Tub",
+            "Sea Terrace",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        },
+        {
+          "name": "Cycladic Cliff Residence",
+          "description": "Private sanctuary with dedicated sun courtyard and sunset tasting table.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 128,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 182000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Dining Terrace",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "finca-tramuntana-deia",
+      "name": "Finca Tramuntana",
+      "destinationSlug": "mallorca",
+      "destination": "Mallorca",
+      "country": "Spain",
+      "city": "Deià",
+      "address": "Camí de Son Marroig 12, 07179 Deià",
+      "category": "resort",
+      "description": "A seventeenth-century honey-stone estate set amid terraced olive groves, featuring a serene mountain lap pool and farm-table courtyard.",
+      "heroImage": "/images/mallorca-1600.webp",
+      "galleryImages": [
+        "/images/lake-como-1600.webp",
+        "/images/marrakech-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Wine Cellar",
+        "Spa",
+        "Wellness",
+        "Michelin Dining"
+      ],
+      "seedRating": "4.87",
+      "seedReviewCount": 95,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Olive Grove Room",
+          "description": "Whitewashed beams and raw linen opening onto ancient olive terraces.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 45,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 64000,
+          "amenities": [
+            "Garden Terrace",
+            "Stone Bath",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        },
+        {
+          "name": "Serra Mountain Suite",
+          "description": "Corner estate suite looking toward the golden cliffs of the Tramuntana.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 76,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 98000,
+          "amenities": [
+            "Panoramic Terrace",
+            "Fireplace",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/marrakech-1600.webp"
+        },
+        {
+          "name": "Stone Press Pool Villa",
+          "description": "Converted olive-mill residence surrounded by fragrant rosemary gardens.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 158,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 179000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Full Kitchen",
+            "Outdoor Shower"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "casa-son-soller",
+      "name": "Casa Son Sóller",
+      "destinationSlug": "mallorca",
+      "destination": "Mallorca",
+      "country": "Spain",
+      "city": "Sóller",
+      "address": "Carrer de la Lluna 44, 07100 Sóller",
+      "category": "boutique",
+      "description": "A tranquil orange-grove manor house uniting restored Balearic sandstone, artisan textiles, and quiet sunlit garden pools.",
+      "heroImage": "/images/mallorca-1600.webp",
+      "galleryImages": [
+        "/images/amalfi-coast-1600.webp",
+        "/images/paris-1600.webp"
+      ],
+      "amenities": [
+        "Wellness",
+        "Concierge",
+        "Wine Cellar",
+        "Fireplace Lounge",
+        "Spa"
+      ],
+      "seedRating": "4.78",
+      "seedReviewCount": 68,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Orange Orchard Room",
+          "description": "Breezy ground-level room scented by citrus blossoms year-round.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 40,
+          "bedConfig": "1 Queen Bed",
+          "pricePerNightCents": 54000,
+          "amenities": [
+            "Orchard View",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        },
+        {
+          "name": "Loggia Courtyard Suite",
+          "description": "Vaulted living parlor leading to a shaded limestone reading terrace.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 64,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 82000,
+          "amenities": [
+            "Private Patio",
+            "Soaking Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/paris-1600.webp"
+        },
+        {
+          "name": "Manor Garden Suite",
+          "description": "Two-bedroom wing opening privately onto the estate lap pool.",
+          "roomType": "Residence",
+          "maxGuests": 4,
+          "sizeSqm": 122,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 139000,
+          "amenities": [
+            "Garden Terrace",
+            "Butler Service",
+            "Dining Salon"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "pichola-palace-udaipur",
+      "name": "Tajara Lake Palace",
+      "destinationSlug": "udaipur",
+      "destination": "Udaipur",
+      "country": "India",
+      "city": "Udaipur",
+      "address": "Island Sanctuary, Lake Pichola, Udaipur 313001",
+      "category": "palace",
+      "description": "A white marble palace moored across Lake Pichola with carved jharokha balconies, lantern-lit courtyards, and private wooden shikara transfers.",
+      "heroImage": "/images/udaipur-1600.webp",
+      "galleryImages": [
+        "/images/jaipur-1600.webp",
+        "/images/alleppey-1600.webp",
+        "/images/lake-como-1600.webp"
+      ],
+      "amenities": [
+        "Private Boat Dock",
+        "Thermal Spa",
+        "Michelin Dining",
+        "Infinity Pool",
+        "Concierge",
+        "Butler Service"
+      ],
+      "seedRating": "4.96",
+      "seedReviewCount": 214,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Jharokha Lake Room",
+          "description": "Carved marble window alcove framing sunrise mist across Lake Pichola.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 52,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 62000,
+          "amenities": [
+            "Lake View Balcony",
+            "Marble Bath",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        },
+        {
+          "name": "Mewar Royal Suite",
+          "description": "Hand-painted frescoes, antique teak furnishings, and panoramic lake colonnade.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 92,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 108000,
+          "amenities": [
+            "Butler Service",
+            "Soaking Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/alleppey-1600.webp"
+        },
+        {
+          "name": "Maharana Water Pavilion",
+          "description": "Private marble wing suspended above the water with rooftop dining pavilion.",
+          "roomType": "Penthouse",
+          "maxGuests": 4,
+          "sizeSqm": 210,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 248000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Dedicated Chef",
+            "Private Pier"
+          ],
+          "imageUrl": "/images/lake-como-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "aravalli-haveli-udaipur",
+      "name": "Aravalli Ridge Haveli",
+      "destinationSlug": "udaipur",
+      "destination": "Udaipur",
+      "country": "India",
+      "city": "Udaipur",
+      "address": "Badi Lake Road, Udaipur 313025",
+      "category": "resort",
+      "description": "Set in the peaceful hills overlooking Badi Lake, this sandstone retreat pairs Ayurvedic wellness pavilions with mirror-still courtyard pools.",
+      "heroImage": "/images/udaipur-1600.webp",
+      "galleryImages": [
+        "/images/jaipur-1600.webp",
+        "/images/marrakech-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Spa",
+        "Wellness",
+        "Fireplace Lounge",
+        "Concierge"
+      ],
+      "seedRating": "4.85",
+      "seedReviewCount": 109,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Hillside Courtyard Room",
+          "description": "Lime-plastered suite dressed in hand-block-printed organic cottons.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 48,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 46000,
+          "amenities": [
+            "Garden Terrace",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        },
+        {
+          "name": "Aravalli View Suite",
+          "description": "Quiet elevated terrace gazing over undulating ridges and lotus ponds.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 82,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 78000,
+          "amenities": [
+            "Panoramic Terrace",
+            "Soaking Tub",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/marrakech-1600.webp"
+        },
+        {
+          "name": "Lakeview Pool Villa",
+          "description": "Walled sandstone sanctuary with heated lap pool and private courtyard hearth.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 168,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 146000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Outdoor Shower",
+            "Dedicated Chef"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "surya-haveli-jaipur",
+      "name": "Surya Courtyard Haveli",
+      "destinationSlug": "jaipur",
+      "destination": "Jaipur",
+      "country": "India",
+      "city": "Jaipur",
+      "address": "Civil Lines Road, Jaipur 302006",
+      "category": "palace",
+      "description": "A restored royal terracotta residence built around symmetrical reflecting pools, carved sandstone chhatris, and bougainvillea-draped colonnades.",
+      "heroImage": "/images/jaipur-1600.webp",
+      "galleryImages": [
+        "/images/udaipur-1600.webp",
+        "/images/marrakech-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Spa",
+        "Wine Cellar",
+        "Concierge",
+        "Butler Service",
+        "Michelin Dining"
+      ],
+      "seedRating": "4.91",
+      "seedReviewCount": 176,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Pink City Garden Room",
+          "description": "Tall scalloped arches opening onto shaded courtyard fountains.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 50,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 49000,
+          "amenities": [
+            "Garden Patio",
+            "Marble Bath",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/udaipur-1600.webp"
+        },
+        {
+          "name": "Sandstone Colonnade Suite",
+          "description": "Sunlit salon inlaid with lime-terrazzo floors and brass lantern lighting.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 86,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 86000,
+          "amenities": [
+            "Private Balcony",
+            "Butler Service",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/marrakech-1600.webp"
+        },
+        {
+          "name": "Amer Heritage Residence",
+          "description": "Secluded two-bedroom courtyard wing overlooking sculpted stepwell pools.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 185,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 172000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Dining Salon",
+            "Dedicated Chef"
+          ],
+          "imageUrl": "/images/udaipur-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "kunda-stepwell-jaipur",
+      "name": "Kunda Stepwell Retreat",
+      "destinationSlug": "jaipur",
+      "destination": "Jaipur",
+      "country": "India",
+      "city": "Amer",
+      "address": "Kunda Village Lane, Amer, Jaipur 302028",
+      "category": "boutique",
+      "description": "Minimalist red-sandstone pavilions outside the historic fortress walls, celebrating slow Rajasthani craft, astronomy decks, and twilight firepits.",
+      "heroImage": "/images/jaipur-1600.webp",
+      "galleryImages": [
+        "/images/udaipur-1600.webp",
+        "/images/alleppey-1600.webp"
+      ],
+      "amenities": [
+        "Wellness",
+        "Spa",
+        "Fireplace Lounge",
+        "Concierge",
+        "Infinity Pool"
+      ],
+      "seedRating": "4.83",
+      "seedReviewCount": 87,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Stepwell Pavilion Room",
+          "description": "Cool stone interiors framed by brass latticework and desert light.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 44,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 41000,
+          "amenities": [
+            "Garden View",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/udaipur-1600.webp"
+        },
+        {
+          "name": "Terracotta Terrace Suite",
+          "description": "Private upper terrace designed for stargazing over the Amer hills.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 72,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 69000,
+          "amenities": [
+            "Rooftop Terrace",
+            "Outdoor Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/alleppey-1600.webp"
+        },
+        {
+          "name": "Fortress View Villa",
+          "description": "Freestanding courtyard villa framed by neem trees and stone water channels.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 152,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 129000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Butler Service",
+            "Outdoor Shower"
+          ],
+          "imageUrl": "/images/udaipur-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "vembanad-teak-house-alleppey",
+      "name": "Vembanad Teak House",
+      "destinationSlug": "alleppey",
+      "destination": "Alleppey",
+      "country": "India",
+      "city": "Alleppey",
+      "address": "Punnamada Lake Shore, Alappuzha 688006",
+      "category": "resort",
+      "description": "Heritage Kerala timber pavilions stretching along mirror-calm backwaters, uniting dawn boat excursions with traditional Ayurvedic sanctuary rituals.",
+      "heroImage": "/images/alleppey-1600.webp",
+      "galleryImages": [
+        "/images/bali-1600.webp",
+        "/images/udaipur-1600.webp"
+      ],
+      "amenities": [
+        "Private Boat Dock",
+        "Infinity Pool",
+        "Spa",
+        "Wellness",
+        "Concierge"
+      ],
+      "seedRating": "4.89",
+      "seedReviewCount": 141,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Palm Lagoon Veranda",
+          "description": "Deep shaded teak veranda drifting right beside coconut palms and passing canoes.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 54,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 42000,
+          "amenities": [
+            "Lagoon View",
+            "Outdoor Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/bali-1600.webp"
+        },
+        {
+          "name": "Backwater Pool Suite",
+          "description": "Hand-carved timber suite featuring private infinity edge over Vembanad Lake.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 88,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 72000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Lakefront Loggia",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/udaipur-1600.webp"
+        },
+        {
+          "name": "Heritage Kettuvallam Villa",
+          "description": "Expansive shoreline sanctuary including a private evening houseboat cruise.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 162,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 134000,
+          "amenities": [
+            "Private Pier",
+            "Dedicated Chef",
+            "Ayurvedic Spa Suite"
+          ],
+          "imageUrl": "/images/bali-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "malabar-lotus-sanctuary",
+      "name": "Malabar Lotus Sanctuary",
+      "destinationSlug": "alleppey",
+      "destination": "Alleppey",
+      "country": "India",
+      "city": "Kumarakom",
+      "address": "Cavalry Point, Kumarakom 686563",
+      "category": "villa",
+      "description": "An intimate collection of twelve waterfront clay-tile villas enveloped by lotus ponds, spice gardens, and restorative coastal breezes.",
+      "heroImage": "/images/alleppey-1600.webp",
+      "galleryImages": [
+        "/images/bali-1600.webp",
+        "/images/seychelles-1600.webp"
+      ],
+      "amenities": [
+        "Wellness",
+        "Spa",
+        "Private Boat Dock",
+        "Infinity Pool",
+        "Wine Cellar"
+      ],
+      "seedRating": "4.80",
+      "seedReviewCount": 73,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Lotus Garden Cottage",
+          "description": "Breezy gabled roof pavilion tucked amid nutmeg and cardamom groves.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 46,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 38000,
+          "amenities": [
+            "Garden Patio",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/bali-1600.webp"
+        },
+        {
+          "name": "Emerald Channel Villa",
+          "description": "Private canal-side deck perfect for tranquil sunrise tea watching.",
+          "roomType": "Villa",
+          "maxGuests": 3,
+          "sizeSqm": 96,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 66000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Canal Terrace",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        },
+        {
+          "name": "Spice Estate Residence",
+          "description": "Two-bedroom family sanctuary framed by tranquil backwater waterways.",
+          "roomType": "Residence",
+          "maxGuests": 5,
+          "sizeSqm": 175,
+          "bedConfig": "2 King Beds & Daybed",
+          "pricePerNightCents": 119000,
+          "amenities": [
+            "Lap Pool",
+            "Dedicated Chef",
+            "Private Pier"
+          ],
+          "imageUrl": "/images/bali-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "kanso-pavilion-kyoto",
+      "name": "Kanso Pavilion",
+      "destinationSlug": "kyoto",
+      "destination": "Kyoto",
+      "country": "Japan",
+      "city": "Kyoto",
+      "address": "42 Higashiyama-ku, Kyoto 605-0001",
+      "category": "boutique",
+      "description": "An intimate ryokan reimagined in hinoki cypress, raw plaster, and moss-draped stone courtyards tucked moments from quiet temple lanes.",
+      "heroImage": "/images/kyoto-1600.webp",
+      "galleryImages": [
+        "/images/tokyo-1600.webp",
+        "/images/bali-1600.webp"
+      ],
+      "amenities": [
+        "Private Onsen",
+        "Kaiseki Dining",
+        "Tea Ceremony Room",
+        "Moss Garden",
+        "Wellness"
+      ],
+      "seedRating": "4.95",
+      "seedReviewCount": 94,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Cedar Garden Room",
+          "description": "Quiet minimalist room softened by washi screens and fragrant hinoki joinery.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 46,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 72000,
+          "amenities": [
+            "Garden View",
+            "Stone Bath",
+            "Tea Alcove"
+          ],
+          "imageUrl": "/images/tokyo-1600.webp"
+        },
+        {
+          "name": "Zen Courtyard Suite",
+          "description": "Tatami parlor paired with bespoke oak furnishings and sliding shoji screens.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 68,
+          "bedConfig": "2 Futons or 1 King Bed",
+          "pricePerNightCents": 98000,
+          "amenities": [
+            "Tea Alcove",
+            "Stone Bath",
+            "Garden Access"
+          ],
+          "imageUrl": "/images/bali-1600.webp"
+        },
+        {
+          "name": "Hinoki Onsen Pavilion",
+          "description": "Standalone garden pavilion featuring an open-air cedar soaking bath fed by mineral springs.",
+          "roomType": "Pavilion",
+          "maxGuests": 2,
+          "sizeSqm": 92,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 138000,
+          "amenities": [
+            "Private Mineral Onsen",
+            "Garden View",
+            "Kaiseki Dinner"
+          ],
+          "imageUrl": "/images/tokyo-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "arashiyama-moss-ryokan",
+      "name": "Arashiyama Moss Ryokan",
+      "destinationSlug": "kyoto",
+      "destination": "Kyoto",
+      "country": "Japan",
+      "city": "Arashiyama",
+      "address": "16 Sagatenryuji, Ukyo-ku, Kyoto 616-8385",
+      "category": "resort",
+      "description": "Perched beside bamboo groves and the Katsura River, this tranquil sanctuary celebrates seasonal kaiseki dining and thermal cedar bathing.",
+      "heroImage": "/images/kyoto-1600.webp",
+      "galleryImages": [
+        "/images/tokyo-1600.webp",
+        "/images/big-sur-1600.webp"
+      ],
+      "amenities": [
+        "Private Onsen",
+        "Kaiseki Dining",
+        "Spa",
+        "Wellness",
+        "Moss Garden"
+      ],
+      "seedRating": "4.86",
+      "seedReviewCount": 79,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Bamboo Terrace Room",
+          "description": "Floor-to-ceiling windows gazing out across swaying bamboo silhouettes.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 44,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 66000,
+          "amenities": [
+            "River View",
+            "Deep Soaking Tub",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/tokyo-1600.webp"
+        },
+        {
+          "name": "Katsura River Suite",
+          "description": "Open-air riverfront veranda paired with a steam-warmed granite soaking pool.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 74,
+          "bedConfig": "1 King Bed & Futon",
+          "pricePerNightCents": 102000,
+          "amenities": [
+            "Private Mineral Onsen",
+            "Tea Alcove",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/big-sur-1600.webp"
+        },
+        {
+          "name": "Imperial Maple Villa",
+          "description": "Secluded maple-shaded pavilion accessible through a quiet stepped stone bridge.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 136,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 176000,
+          "amenities": [
+            "Private Onsen",
+            "Moss Garden",
+            "Kaiseki Dinner"
+          ],
+          "imageUrl": "/images/tokyo-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "kiri-sky-sanctuary-tokyo",
+      "name": "Kiri Sky Sanctuary",
+      "destinationSlug": "tokyo",
+      "destination": "Tokyo",
+      "country": "Japan",
+      "city": "Minato",
+      "address": "6-12-8 Akasaka, Minato-ku, Tokyo 107-0052",
+      "category": "palace",
+      "description": "Soaring above Tokyo in hushed hinoki timber and honed basalt, Kiri Sky pairs hearthside lounges with far-horizon views of Mount Fuji.",
+      "heroImage": "/images/tokyo-1600.webp",
+      "galleryImages": [
+        "/images/kyoto-1600.webp",
+        "/images/paris-1600.webp"
+      ],
+      "amenities": [
+        "Michelin Dining",
+        "Thermal Spa",
+        "Private Onsen",
+        "Concierge",
+        "Chauffeur Service"
+      ],
+      "seedRating": "4.93",
+      "seedReviewCount": 162,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Aoyama Horizon Room",
+          "description": "Quiet timber-framed retreat floating fifty floors above lantern-lit boulevards.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 52,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 82000,
+          "amenities": [
+            "City Skyline View",
+            "Deep Soaking Tub",
+            "Espresso Bar"
+          ],
+          "imageUrl": "/images/kyoto-1600.webp"
+        },
+        {
+          "name": "Fuji Crest Suite",
+          "description": "Corner living salon framed by crisp cedar mullions pointing west to Mount Fuji.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 86,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 134000,
+          "amenities": [
+            "Fireplace",
+            "Butler Service",
+            "Tea Alcove"
+          ],
+          "imageUrl": "/images/paris-1600.webp"
+        },
+        {
+          "name": "Kiri Penthouse Residence",
+          "description": "Full-wing sky residence with stone fireplace and panoramic dining library.",
+          "roomType": "Penthouse",
+          "maxGuests": 4,
+          "sizeSqm": 204,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 320000,
+          "amenities": [
+            "Private Onsen",
+            "Dedicated Chef",
+            "Private Elevator"
+          ],
+          "imageUrl": "/images/kyoto-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "yanaka-courtyard-house",
+      "name": "Yanaka Courtyard House",
+      "destinationSlug": "tokyo",
+      "destination": "Tokyo",
+      "country": "Japan",
+      "city": "Taito",
+      "address": "3-8-14 Yanaka, Taito-ku, Tokyo 110-0001",
+      "category": "boutique",
+      "description": "A hushed modern townhouse tucked into historic Yanaka, offering twelve plaster-and-oak suites around an intimate maple garden.",
+      "heroImage": "/images/tokyo-1600.webp",
+      "galleryImages": [
+        "/images/kyoto-1600.webp",
+        "/images/mallorca-1600.webp"
+      ],
+      "amenities": [
+        "Tea Ceremony Room",
+        "Moss Garden",
+        "Concierge",
+        "Wellness",
+        "Kaiseki Dining"
+      ],
+      "seedRating": "4.81",
+      "seedReviewCount": 64,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Maple Garden Room",
+          "description": "Thoughtfully proportioned refuge grounded in handmade ceramic textures.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 38,
+          "bedConfig": "1 Queen Bed",
+          "pricePerNightCents": 56000,
+          "amenities": [
+            "Courtyard View",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/kyoto-1600.webp"
+        },
+        {
+          "name": "Craft Atelier Suite",
+          "description": "Sunlit corner studio celebrating contemporary Japanese woodwork and textiles.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 62,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 89000,
+          "amenities": [
+            "Deep Soaking Tub",
+            "Tea Alcove",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        },
+        {
+          "name": "Penthouse Tea House",
+          "description": "Top-floor cedar sanctuary with private gravel garden and soaking bath.",
+          "roomType": "Penthouse",
+          "maxGuests": 3,
+          "sizeSqm": 108,
+          "bedConfig": "1 King Bed & Futon",
+          "pricePerNightCents": 148000,
+          "amenities": [
+            "Rooftop Terrace",
+            "Private Onsen",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/kyoto-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "sawah-canopy-ubud",
+      "name": "Sawah Canopy Villas",
+      "destinationSlug": "bali",
+      "destination": "Ubud & Bali",
+      "country": "Indonesia",
+      "city": "Ubud",
+      "address": "Banjar Sayan Ridge, Ubud 80571, Bali",
+      "category": "villa",
+      "description": "Architectural bamboo and limestone pavilions suspended above the Ayung River gorge with cantilevered infinity pools and morning mist rituals.",
+      "heroImage": "/images/bali-1600.webp",
+      "galleryImages": [
+        "/images/alleppey-1600.webp",
+        "/images/seychelles-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Spa",
+        "Wellness",
+        "Private Plunge Pool",
+        "Concierge"
+      ],
+      "seedRating": "4.92",
+      "seedReviewCount": 184,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Valley Breeze Suite",
+          "description": "Curved bamboo eaves framing uninterrupted emerald canopy horizons.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 66,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 52000,
+          "amenities": [
+            "Jungle View Deck",
+            "Outdoor Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/alleppey-1600.webp"
+        },
+        {
+          "name": "Canopy Infinity Villa",
+          "description": "Cantilevered saltwater pool floating directly over terraced river palms.",
+          "roomType": "Villa",
+          "maxGuests": 2,
+          "sizeSqm": 112,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 88000,
+          "amenities": [
+            "Infinity Pool",
+            "Soaking Tub",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        },
+        {
+          "name": "Ayung Two-Bedroom Sanctuary",
+          "description": "Expansive cliff-edge estate with open living pavilion and sunrise deck.",
+          "roomType": "Residence",
+          "maxGuests": 4,
+          "sizeSqm": 215,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 164000,
+          "amenities": [
+            "Lap Pool",
+            "Dedicated Chef",
+            "Private Yoga Deck"
+          ],
+          "imageUrl": "/images/alleppey-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "tirta-limestone-uluwatu",
+      "name": "Tirta Limestone Reserve",
+      "destinationSlug": "bali",
+      "destination": "Ubud & Bali",
+      "country": "Indonesia",
+      "city": "Uluwatu",
+      "address": "Jalan Pantai Selatan, Pecatu 80361, Bali",
+      "category": "resort",
+      "description": "A serene hillside reserve carved from pale Balinese limestone overlooking tranquil jungle ravines and golden horizon pools.",
+      "heroImage": "/images/bali-1600.webp",
+      "galleryImages": [
+        "/images/maldives-1600.webp",
+        "/images/alleppey-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Spa",
+        "Wellness",
+        "Wine Cellar",
+        "Private Beach Club"
+      ],
+      "seedRating": "4.84",
+      "seedReviewCount": 118,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Limestone Garden Villa",
+          "description": "Enclosed coral-stone garden court designed for effortless indoor-outdoor living.",
+          "roomType": "Villa",
+          "maxGuests": 2,
+          "sizeSqm": 82,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 61000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Outdoor Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/maldives-1600.webp"
+        },
+        {
+          "name": "Horizon Pool Villa",
+          "description": "Elevated limestone pavilion capturing dusk breezes above the southern reef.",
+          "roomType": "Villa",
+          "maxGuests": 3,
+          "sizeSqm": 124,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 94000,
+          "amenities": [
+            "Infinity Pool",
+            "Ocean Terrace",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/alleppey-1600.webp"
+        },
+        {
+          "name": "Pecatu Estate Residence",
+          "description": "Private headland sanctuary suited to lingering gatherings by the sea.",
+          "roomType": "Residence",
+          "maxGuests": 6,
+          "sizeSqm": 260,
+          "bedConfig": "3 King Beds",
+          "pricePerNightCents": 210000,
+          "amenities": [
+            "Lap Pool",
+            "Dedicated Chef",
+            "Outdoor Cinema"
+          ],
+          "imageUrl": "/images/maldives-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "serena-atoll-maldives",
+      "name": "Serena Atoll Reserve",
+      "destinationSlug": "maldives",
+      "destination": "Baa Atoll",
+      "country": "Maldives",
+      "city": "Baa Atoll",
+      "address": "Private Lagoon Island, Baa Atoll 06160",
+      "category": "resort",
+      "description": "Overwater teak sanctuaries floating over a protected turquoise lagoon, reached exclusively by private seaplane at golden hour.",
+      "heroImage": "/images/maldives-1600.webp",
+      "galleryImages": [
+        "/images/seychelles-1600.webp",
+        "/images/amalfi-coast-1600.webp"
+      ],
+      "amenities": [
+        "Overwater Villas",
+        "Marine Observatory",
+        "Private Seaplane",
+        "Lagoon Spa",
+        "Dive Center"
+      ],
+      "seedRating": "4.94",
+      "seedReviewCount": 165,
+      "featured": true,
+      "rooms": [
+        {
+          "name": "Lagoon Horizon Pool Suite",
+          "description": "Sheltered overwater suite with direct ladder access into coral gardens.",
+          "roomType": "Overwater Villa",
+          "maxGuests": 2,
+          "sizeSqm": 118,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 149000,
+          "amenities": [
+            "Lagoon Steps",
+            "Private Plunge Pool",
+            "Island Host"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        },
+        {
+          "name": "Sunset Overwater Pool Villa",
+          "description": "Uninterrupted horizon deck with infinity edge directly above coral gardens.",
+          "roomType": "Overwater Villa",
+          "maxGuests": 3,
+          "sizeSqm": 155,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 215000,
+          "amenities": [
+            "Lagoon Steps",
+            "Infinity Pool",
+            "Outdoor Cinema",
+            "Island Host"
+          ],
+          "imageUrl": "/images/amalfi-coast-1600.webp"
+        },
+        {
+          "name": "Two-Bedroom Beach Sanctuary",
+          "description": "Direct powder-sand access framed by sea grape trees and private dining pavilion.",
+          "roomType": "Beach Villa",
+          "maxGuests": 5,
+          "sizeSqm": 230,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 325000,
+          "amenities": [
+            "Private Beach",
+            "Lap Pool",
+            "Dedicated Chef"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "noonu-coral-pavilion",
+      "name": "Noonu Coral Pavilion",
+      "destinationSlug": "maldives",
+      "destination": "Baa Atoll",
+      "country": "Maldives",
+      "city": "Noonu Atoll",
+      "address": "Velavaru Cay, Noonu Atoll 04010",
+      "category": "villa",
+      "description": "An intimate collection of sun-bleached island pavilions pairing underwater astronomy dining with reef restoration excursions.",
+      "heroImage": "/images/maldives-1600.webp",
+      "galleryImages": [
+        "/images/seychelles-1600.webp",
+        "/images/bali-1600.webp"
+      ],
+      "amenities": [
+        "Overwater Villas",
+        "Dive Center",
+        "Lagoon Spa",
+        "Private Seaplane",
+        "Wellness"
+      ],
+      "seedRating": "4.86",
+      "seedReviewCount": 98,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "White Sand Beach Villa",
+          "description": "Direct shoreline walkway veiled by pandanus palms and pale coral sand.",
+          "roomType": "Beach Villa",
+          "maxGuests": 2,
+          "sizeSqm": 108,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 132000,
+          "amenities": [
+            "Private Beach",
+            "Outdoor Shower",
+            "Island Host"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        },
+        {
+          "name": "Reef Edge Overwater Villa",
+          "description": "Glass-edged veranda hovering over quiet sea-turtle feeding grounds.",
+          "roomType": "Overwater Villa",
+          "maxGuests": 3,
+          "sizeSqm": 148,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 192000,
+          "amenities": [
+            "Lagoon Steps",
+            "Infinity Pool",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/bali-1600.webp"
+        },
+        {
+          "name": "Atoll Lagoon Residence",
+          "description": "Private sandbar compound connected by timber jetty and sunrise pavilion.",
+          "roomType": "Residence",
+          "maxGuests": 6,
+          "sizeSqm": 285,
+          "bedConfig": "3 King Beds",
+          "pricePerNightCents": 360000,
+          "amenities": [
+            "Lap Pool",
+            "Dedicated Chef",
+            "Private Pier"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "granite-cove-seychelles",
+      "name": "Granite Cove Reserve",
+      "destinationSlug": "seychelles",
+      "destination": "Seychelles",
+      "country": "Seychelles",
+      "city": "La Digue",
+      "address": "Anse Cocos Ridge, La Digue, Seychelles",
+      "category": "resort",
+      "description": "Thatched architectural pavilions nestled among sculpted pink-granite boulders overlooking an untouched turquoise Indian Ocean cove.",
+      "heroImage": "/images/seychelles-1600.webp",
+      "galleryImages": [
+        "/images/maldives-1600.webp",
+        "/images/cape-town-1600.webp"
+      ],
+      "amenities": [
+        "Private Beach Club",
+        "Infinity Pool",
+        "Spa",
+        "Dive Center",
+        "Helipad"
+      ],
+      "seedRating": "4.93",
+      "seedReviewCount": 122,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Granite Canopy Villa",
+          "description": "Elevated timber retreat framed by ancient boulders and warm trade winds.",
+          "roomType": "Villa",
+          "maxGuests": 2,
+          "sizeSqm": 110,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 138000,
+          "amenities": [
+            "Sea Terrace",
+            "Outdoor Shower",
+            "Private Plunge Pool"
+          ],
+          "imageUrl": "/images/maldives-1600.webp"
+        },
+        {
+          "name": "Cove Horizon Pool Villa",
+          "description": "Unobstructed Indian Ocean deck descending directly to pale powder sands.",
+          "roomType": "Villa",
+          "maxGuests": 3,
+          "sizeSqm": 152,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 198000,
+          "amenities": [
+            "Infinity Pool",
+            "Butler Service",
+            "Private Beach"
+          ],
+          "imageUrl": "/images/cape-town-1600.webp"
+        },
+        {
+          "name": "Boulders Estate Sanctuary",
+          "description": "Secluded two-villa headland compound with private beach cove and wine vault.",
+          "roomType": "Residence",
+          "maxGuests": 5,
+          "sizeSqm": 270,
+          "bedConfig": "2 King Beds & Daybed",
+          "pricePerNightCents": 345000,
+          "amenities": [
+            "Lap Pool",
+            "Dedicated Chef",
+            "Helipad"
+          ],
+          "imageUrl": "/images/maldives-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "praslin-palm-sanctuary",
+      "name": "Praslin Palm Sanctuary",
+      "destinationSlug": "seychelles",
+      "destination": "Seychelles",
+      "country": "Seychelles",
+      "city": "Praslin",
+      "address": "Anse Kerlan Bay, Praslin, Seychelles",
+      "category": "villa",
+      "description": "A quiet eco-luxury island estate set between coco-de-mer palm forests and calm reef-sheltered coves.",
+      "heroImage": "/images/seychelles-1600.webp",
+      "galleryImages": [
+        "/images/maldives-1600.webp",
+        "/images/alleppey-1600.webp"
+      ],
+      "amenities": [
+        "Wellness",
+        "Spa",
+        "Private Beach Club",
+        "Infinity Pool",
+        "Concierge"
+      ],
+      "seedRating": "4.82",
+      "seedReviewCount": 74,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Coco Palm Suite",
+          "description": "Hand-crafted cedar interiors resting steps from calm turquoise shallows.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 78,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 96000,
+          "amenities": [
+            "Garden Terrace",
+            "Outdoor Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/maldives-1600.webp"
+        },
+        {
+          "name": "Lagoon Edge Villa",
+          "description": "Sunset-facing deck framed by wild takamaka trees and smooth granite stones.",
+          "roomType": "Villa",
+          "maxGuests": 2,
+          "sizeSqm": 128,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 146000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Sea Terrace",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/alleppey-1600.webp"
+        },
+        {
+          "name": "Oceanic Two-Bedroom Villa",
+          "description": "Generous coastal pavilion designed for barefoot island stillness.",
+          "roomType": "Residence",
+          "maxGuests": 4,
+          "sizeSqm": 220,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 258000,
+          "amenities": [
+            "Lap Pool",
+            "Dedicated Chef",
+            "Private Beach"
+          ],
+          "imageUrl": "/images/maldives-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "dar-ocra-marrakech",
+      "name": "Dar Ocra Marrakech",
+      "destinationSlug": "marrakech",
+      "destination": "Marrakech",
+      "country": "Morocco",
+      "city": "Marrakech",
+      "address": "Route de l'Ourika Km 9, Marrakech 40000",
+      "category": "palace",
+      "description": "Warm rose-ochre tadelakt walls, carved cedar arches, and a tranquil emerald courtyard pool framed by distant snow-dusted Atlas peaks.",
+      "heroImage": "/images/marrakech-1600.webp",
+      "galleryImages": [
+        "/images/jaipur-1600.webp",
+        "/images/udaipur-1600.webp"
+      ],
+      "amenities": [
+        "Private Hammam",
+        "Infinity Pool",
+        "Spa",
+        "Concierge",
+        "Fireplace Lounge"
+      ],
+      "seedRating": "4.90",
+      "seedReviewCount": 157,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Orange Blossom Room",
+          "description": "Lime-plastered arches and zellige tilework overlooking fragrant citrus gardens.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 46,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 49000,
+          "amenities": [
+            "Courtyard View",
+            "Private Hammam",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        },
+        {
+          "name": "Atlas Courtyard Suite",
+          "description": "Hand-loomed wool textiles and carved cedar ceiling framing mountain light.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 82,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 84000,
+          "amenities": [
+            "Fireplace",
+            "Rooftop Terrace",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/udaipur-1600.webp"
+        },
+        {
+          "name": "Riad Pavilion Villa",
+          "description": "Private walled riad compound complete with olive-shaded plunge pool.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 176,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 158000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Dedicated Chef",
+            "Dining Terrace"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "palmeraie-stone-house",
+      "name": "Palmeraie Stone House",
+      "destinationSlug": "marrakech",
+      "destination": "Marrakech",
+      "country": "Morocco",
+      "city": "Marrakech",
+      "address": "Circuit de la Palmeraie, Marrakech 40000",
+      "category": "resort",
+      "description": "A serene desert-edge retreat uniting rammed-earth minimalism, ancient palm groves, and lantern-lit courtyard dining.",
+      "heroImage": "/images/marrakech-1600.webp",
+      "galleryImages": [
+        "/images/jaipur-1600.webp",
+        "/images/mallorca-1600.webp"
+      ],
+      "amenities": [
+        "Spa",
+        "Wellness",
+        "Infinity Pool",
+        "Private Hammam",
+        "Wine Cellar"
+      ],
+      "seedRating": "4.82",
+      "seedReviewCount": 89,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Palm Grove Suite",
+          "description": "Cool earthen walls opening onto quiet reflecting channels and date palms.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 58,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 45000,
+          "amenities": [
+            "Garden Patio",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        },
+        {
+          "name": "Tadelakt Pool Villa",
+          "description": "Sculpted plaster sanctuary lit warmly by perforated brass lanterns.",
+          "roomType": "Villa",
+          "maxGuests": 3,
+          "sizeSqm": 106,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 79000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Fireplace",
+            "Outdoor Shower"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        },
+        {
+          "name": "Desert Garden Residence",
+          "description": "Two-bedroom earth-built retreat surrounded by wild rosemary and figs.",
+          "roomType": "Residence",
+          "maxGuests": 5,
+          "sizeSqm": 198,
+          "bedConfig": "2 King Beds & Daybed",
+          "pricePerNightCents": 142000,
+          "amenities": [
+            "Lap Pool",
+            "Butler Service",
+            "Dining Terrace"
+          ],
+          "imageUrl": "/images/jaipur-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "atlantic-glass-house-cape-town",
+      "name": "Atlantic Glass House",
+      "destinationSlug": "cape-town",
+      "destination": "Cape Town",
+      "country": "South Africa",
+      "city": "Clifton",
+      "address": "18 Victoria Road, Clifton, Cape Town 8005",
+      "category": "boutique",
+      "description": "A modern glass-and-limestone sanctuary poised directly between the Atlantic surf and the sheer granite ramparts of the Twelve Apostles.",
+      "heroImage": "/images/cape-town-1600.webp",
+      "galleryImages": [
+        "/images/big-sur-1600.webp",
+        "/images/seychelles-1600.webp"
+      ],
+      "amenities": [
+        "Infinity Pool",
+        "Wine Cellar",
+        "Spa",
+        "Concierge",
+        "Chauffeur Service"
+      ],
+      "seedRating": "4.89",
+      "seedReviewCount": 131,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Apostles Ridge Room",
+          "description": "Brushed bronze joinery opening directly onto Atlantic horizon sunsets.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 46,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 58000,
+          "amenities": [
+            "Ocean Terrace",
+            "Rain Shower",
+            "Espresso Bar"
+          ],
+          "imageUrl": "/images/big-sur-1600.webp"
+        },
+        {
+          "name": "Clifton Horizon Suite",
+          "description": "Expansive living salon framing Table Mountain dusk glow and crashing surf.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 78,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 96000,
+          "amenities": [
+            "Panoramic Terrace",
+            "Soaking Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/seychelles-1600.webp"
+        },
+        {
+          "name": "Limestone Cliff Penthouse",
+          "description": "Full-width cantilevered deck with private heated lap pool and firepit.",
+          "roomType": "Penthouse",
+          "maxGuests": 4,
+          "sizeSqm": 168,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 184000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Butler Service",
+            "Wine Cellar"
+          ],
+          "imageUrl": "/images/big-sur-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "constantia-vine-estate",
+      "name": "Constantia Vine Estate",
+      "destinationSlug": "cape-town",
+      "destination": "Cape Town",
+      "country": "South Africa",
+      "city": "Constantia",
+      "address": "Klaasenbosch Drive, Constantia 7806",
+      "category": "villa",
+      "description": "A historic Cape Dutch homestead updated with serene oak interiors amid terraced Sauvignon Blanc vineyards and mountain fynbos.",
+      "heroImage": "/images/cape-town-1600.webp",
+      "galleryImages": [
+        "/images/mallorca-1600.webp",
+        "/images/big-sur-1600.webp"
+      ],
+      "amenities": [
+        "Wine Cellar",
+        "Fireplace Lounge",
+        "Spa",
+        "Wellness",
+        "Infinity Pool"
+      ],
+      "seedRating": "4.81",
+      "seedReviewCount": 77,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Vineyard Cottage Room",
+          "description": "Limewashed heritage walls overlooking tidy rows of mountain-backed vines.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 48,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 46000,
+          "amenities": [
+            "Garden Terrace",
+            "Fireplace",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        },
+        {
+          "name": "Fynbos Terrace Suite",
+          "description": "Vaulted oak-beamed suite facing misty morning light over Constantia valley.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 84,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 76000,
+          "amenities": [
+            "Panoramic Terrace",
+            "Soaking Tub",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/big-sur-1600.webp"
+        },
+        {
+          "name": "Cellar Master Villa",
+          "description": "Private estate wing anchored by a curated South African tasting vault.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 172,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 144000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Dedicated Chef",
+            "Wine Cellar"
+          ],
+          "imageUrl": "/images/mallorca-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "redwood-bluff-big-sur",
+      "name": "Redwood Bluff Retreat",
+      "destinationSlug": "big-sur",
+      "destination": "Big Sur",
+      "country": "United States",
+      "city": "Big Sur",
+      "address": "48210 Highway 1, Big Sur, CA 93920",
+      "category": "alpine",
+      "description": "Weathered cedar and fieldstone pavilions perched on redwood cliffs above drifting Pacific fog, anchored by roaring stone hearths.",
+      "heroImage": "/images/big-sur-1600.webp",
+      "galleryImages": [
+        "/images/patagonia-1600.webp",
+        "/images/cape-town-1600.webp"
+      ],
+      "amenities": [
+        "Fireplace Lounge",
+        "Thermal Spa",
+        "Wellness",
+        "Wine Cellar",
+        "Concierge"
+      ],
+      "seedRating": "4.91",
+      "seedReviewCount": 144,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Canyon Redwood Room",
+          "description": "Warm reclaimed cedar cabin nestled silently amid ancient coastal redwoods.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 50,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 79000,
+          "amenities": [
+            "Fireplace",
+            "Forest Deck",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/patagonia-1600.webp"
+        },
+        {
+          "name": "Pacific Bluff Suite",
+          "description": "Floor-to-ceiling glass walls suspended high over migrating whale coves.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 84,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 134000,
+          "amenities": [
+            "Ocean Terrace",
+            "Outdoor Tub",
+            "Fireplace"
+          ],
+          "imageUrl": "/images/cape-town-1600.webp"
+        },
+        {
+          "name": "Stone Ridge Residence",
+          "description": "Private headland sanctuary with outdoor hearth terrace and cedar sauna.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 178,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 249000,
+          "amenities": [
+            "Private Plunge Pool",
+            "Dedicated Chef",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/patagonia-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "venturo-canyon-house",
+      "name": "Venturo Canyon House",
+      "destinationSlug": "big-sur",
+      "destination": "Big Sur",
+      "country": "United States",
+      "city": "Carmel Highlands",
+      "address": "164 Yankee Point Drive, Carmel, CA 93923",
+      "category": "boutique",
+      "description": "An intimate organic-modernist coastal house pairing Japanese-inspired soaking baths with rugged California cypress headlands.",
+      "heroImage": "/images/big-sur-1600.webp",
+      "galleryImages": [
+        "/images/kyoto-1600.webp",
+        "/images/cape-town-1600.webp"
+      ],
+      "amenities": [
+        "Spa",
+        "Wellness",
+        "Fireplace Lounge",
+        "Wine Cellar",
+        "Concierge"
+      ],
+      "seedRating": "4.83",
+      "seedReviewCount": 82,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Cypress Cove Room",
+          "description": "Tactile wool-and-walnut interiors opening to fog-cooled coastal gardens.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 44,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 68000,
+          "amenities": [
+            "Garden Patio",
+            "Deep Soaking Tub",
+            "Espresso Bar"
+          ],
+          "imageUrl": "/images/kyoto-1600.webp"
+        },
+        {
+          "name": "Headland Hearth Suite",
+          "description": "Panoramic Pacific horizon framed by a sculptural fieldstone chimney.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 76,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 109000,
+          "amenities": [
+            "Fireplace",
+            "Sea Terrace",
+            "Private Bar"
+          ],
+          "imageUrl": "/images/cape-town-1600.webp"
+        },
+        {
+          "name": "Coastal Atelier Villa",
+          "description": "Secluded architectural wing with private garden soaking courtyard.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 156,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 192000,
+          "amenities": [
+            "Private Sauna",
+            "Ocean Terrace",
+            "Butler Service"
+          ],
+          "imageUrl": "/images/kyoto-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "lago-slate-lodge-patagonia",
+      "name": "Lago Slate Lodge",
+      "destinationSlug": "patagonia",
+      "destination": "Patagonia",
+      "country": "Chile",
+      "city": "Torres del Paine",
+      "address": "Sector Lago Sarmiento, Última Esperanza, Chile",
+      "category": "alpine",
+      "description": "A minimalist timber-and-slate expedition sanctuary overlooking turquoise glacial waters and the jagged granite towers of Patagonia.",
+      "heroImage": "/images/patagonia-1600.webp",
+      "galleryImages": [
+        "/images/st-moritz-1600.webp",
+        "/images/big-sur-1600.webp"
+      ],
+      "amenities": [
+        "Fireplace Lounge",
+        "Thermal Spa",
+        "Alpine Spa",
+        "Wellness",
+        "Concierge"
+      ],
+      "seedRating": "4.93",
+      "seedReviewCount": 116,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Steppe Horizon Room",
+          "description": "Warm local lenga timber framing vast golden pampas and glacial winds.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 46,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 82000,
+          "amenities": [
+            "Mountain View",
+            "Rain Shower",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/st-moritz-1600.webp"
+        },
+        {
+          "name": "Glacier Spire Suite",
+          "description": "Expansive corner glass capturing sunrise alpenglow across the granite massifs.",
+          "roomType": "Suite",
+          "maxGuests": 3,
+          "sizeSqm": 82,
+          "bedConfig": "1 King Bed & Daybed",
+          "pricePerNightCents": 129000,
+          "amenities": [
+            "Fireplace",
+            "Lake View Balcony",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/big-sur-1600.webp"
+        },
+        {
+          "name": "Paine Expedition Residence",
+          "description": "Private lakeside house with outdoor firepit deck and expedition guide access.",
+          "roomType": "Residence",
+          "maxGuests": 4,
+          "sizeSqm": 164,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 228000,
+          "amenities": [
+            "Private Sauna",
+            "Dedicated Chef",
+            "Mountain Terrace"
+          ],
+          "imageUrl": "/images/st-moritz-1600.webp"
+        }
+      ]
+    },
+    {
+      "slug": "fjordo-timber-refuge",
+      "name": "Fiordo Timber Refuge",
+      "destinationSlug": "patagonia",
+      "destination": "Patagonia",
+      "country": "Chile",
+      "city": "Puerto Natales",
+      "address": "Costanera Última Esperanza Km 6, Puerto Natales",
+      "category": "resort",
+      "description": "Set where cold southern fjords meet snow-dusted peaks, offering wood-fired barrel baths, regional cellars, and guided glacier traverses.",
+      "heroImage": "/images/patagonia-1600.webp",
+      "galleryImages": [
+        "/images/st-moritz-1600.webp",
+        "/images/cape-town-1600.webp"
+      ],
+      "amenities": [
+        "Thermal Spa",
+        "Wine Cellar",
+        "Fireplace Lounge",
+        "Concierge",
+        "Wellness"
+      ],
+      "seedRating": "4.82",
+      "seedReviewCount": 69,
+      "featured": false,
+      "rooms": [
+        {
+          "name": "Fjord Edge Room",
+          "description": "Quiet minimalist cabin watching shifting light across calm southern waters.",
+          "roomType": "Deluxe Room",
+          "maxGuests": 2,
+          "sizeSqm": 42,
+          "bedConfig": "1 Queen Bed",
+          "pricePerNightCents": 69000,
+          "amenities": [
+            "Sea Terrace",
+            "Heated Balcony",
+            "Breakfast Included"
+          ],
+          "imageUrl": "/images/st-moritz-1600.webp"
+        },
+        {
+          "name": "Windward Loft Suite",
+          "description": "Vaulted slate-roofed loft warmed by wool rugs and wood-burning stove.",
+          "roomType": "Suite",
+          "maxGuests": 2,
+          "sizeSqm": 74,
+          "bedConfig": "1 King Bed",
+          "pricePerNightCents": 108000,
+          "amenities": [
+            "Fireplace",
+            "Panoramic Terrace",
+            "Soaking Tub"
+          ],
+          "imageUrl": "/images/cape-town-1600.webp"
+        },
+        {
+          "name": "Southern Cape Villa",
+          "description": "Secluded two-bedroom refuge poised over the quiet edge of the fjord.",
+          "roomType": "Villa",
+          "maxGuests": 4,
+          "sizeSqm": 148,
+          "bedConfig": "2 King Beds",
+          "pricePerNightCents": 186000,
+          "amenities": [
+            "Private Sauna",
+            "Butler Service",
+            "Dining Terrace"
+          ],
+          "imageUrl": "/images/st-moritz-1600.webp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: aurea-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: ./node_modules/.bin/tsx server.ts
+    healthCheckPath: /api/ready
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: STRICT_ENV
+        value: "true"
+      # Managed PostgreSQL URL from Neon or Supabase (TLS verified automatically)
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      # Exact Vercel frontend origin (never use *)
+      - key: FRONTEND_ORIGIN
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false
+      # Set "true" only for portfolio preview deployments; always creates/uses a non-admin guest account
+      - key: DEMO_LOGIN_ENABLED
+        value: "false"
+      - key: DEMO_GUEST_EMAIL
+        value: demo@aurea.local
+      # Stripe test-mode keys (required for PaymentIntent checkout, signed webhooks, and auto-refunds)
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: VITE_STRIPE_PUBLISHABLE_KEY
+        sync: false
+      # Observability (optional)
+      - key: LOG_LEVEL
+        value: info
+      - key: SENTRY_DSN
+        sync: false

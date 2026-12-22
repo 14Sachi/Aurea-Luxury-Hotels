@@ -1,23 +1,9 @@
-# Dependencies
 node_modules/
-
-# Build output
-dist/
 build/
-
-# Environment variables (never commit real secrets)
-.env
-.env.local
-
-# Logs
-*.log
-npm-debug.log*
-
-# OS / editor
+dist/
+coverage/
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Vite
-.vite/
+*.log
+.env*
+!.env.example
+.aistudio/

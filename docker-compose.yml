@@ -1,0 +1,66 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aurea}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-aurea_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-aurea}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-aurea} -d ${POSTGRES_DB:-aurea}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  migrate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: "no"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-aurea}:${POSTGRES_PASSWORD:-aurea_dev_password}@db:5432/${POSTGRES_DB:-aurea}
+    command: ["./node_modules/.bin/tsx", "src/db/migrate.ts"]
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      NODE_ENV: development
+      STRICT_ENV: "true"
+      PORT: 3000
+      DATABASE_URL: postgresql://${POSTGRES_USER:-aurea}:${POSTGRES_PASSWORD:-aurea_dev_password}@db:5432/${POSTGRES_DB:-aurea}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET must be set (min 16 chars; generate with openssl rand -hex 32)}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:8080}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      VITE_STRIPE_PUBLISHABLE_KEY: ${VITE_STRIPE_PUBLISHABLE_KEY:-}
+    ports:
+      - "3000:3000"
+
+  web:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
+    volumes:
+      - ./dist:/usr/share/nginx/html:ro
+      - ./deploy/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+
+volumes:
+  pgdata:

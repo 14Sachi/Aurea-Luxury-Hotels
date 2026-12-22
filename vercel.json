@@ -1,0 +1,24 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://aurea-api.onrender.com/api/$1" },
+    { "source": "/sitemap.xml", "destination": "https://aurea-api.onrender.com/sitemap.xml" },
+    { "source": "/robots.txt", "destination": "https://aurea-api.onrender.com/robots.txt" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "DENY" }
+      ]
+    }
+  ]
+}
